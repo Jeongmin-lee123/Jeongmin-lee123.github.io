@@ -53,20 +53,21 @@
       <div class="about-grid">
         <div class="about-text">
           <p>
-            기계와 전기를 전공하며 '움직이는 것'을 만드는 일에 관심을 가져왔습니다.
-            재학 중부터 졸업 직후까지 1년 반 동안 이엠코어텍에서 일하며, 선배 보조로 납땜부터 시작해
-            모터 3개로 X·Y·Z축을 움직이는 EMI 측정기의 LabVIEW 프로그램을 맡아 관리했습니다.
+            전기전자공학과 기계시스템설계를 전공하고, 계측 자동화와 피지컬 AI 프로젝트를 경험했습니다.
+            이엠코어텍에서는 LabVIEW와 Arduino를 활용해 EMI 측정 프로그램을 개선하고
+            실시간 측정 결과 시각화 기능을 구현했습니다.
           </p>
           <p>
-            피지컬 AI 과정에서 비전 인식, 센서, 액추에이터 제어를 하나씩 직접 만들어 보았고,
-            마지막 팀 프로젝트에서는 팀장으로 로봇 손 4대와 손 모양 인식 AI를 하나로 묶어
-            보고 판단하고 움직이는 수어 학습 로봇을 완성했습니다.
+            이후 청년 피지컬 AI 일경험 프로젝트에서는 팀장으로서 손 모양 인식 AI와 AI Hand 로봇,
+            웹 대시보드를 통합한 수어 학습 시스템 개발에 참여했습니다.
+            새로운 기술의 구조를 파악하고 필요한 기능을 구현하며,
+            개별 요소를 실제로 동작하는 시스템으로 연결하는 역량을 키우고 있습니다.
           </p>
         </div>
         <dl class="facts">
-          <div><dt>전공</dt><dd>전기전자공학 · 기계시스템설계및생산공학</dd></div>
+          <div><dt>전공</dt><dd>UNIST 전기전자공학(1트랙) · 기계시스템설계(2트랙)</dd></div>
           <div><dt>실무</dt><dd>이엠코어텍 사원 (약 1년 6개월)</dd></div>
-          <div><dt>최근</dt><dd>청년 피지컬AI 일경험 프로젝트 2기 (팀장, 수어 학습 로봇)</dd></div>
+          <div><dt>최근</dt><dd>청년 피지컬 AI 일경험 프로젝트 2기 14조 팀장</dd></div>
           <div><dt>관심</dt><dd>로봇 제어·조작</dd></div>
         </dl>
       </div>
@@ -79,25 +80,34 @@
 
         <article class="card card-wide">
           <p class="card-num">01</p>
-          <h3>AI Hand Sign Bridge · 수어 학습 로봇 (팀장)</h3>
-          <p class="card-desc">청년 피지컬AI 2기 팀 프로젝트 · 5명 · 2026.11~12. 로봇 손 4대가 지문자·지숫자를 보여 주고, 웹캠으로 사용자의 손 모양을 인식해 맞음/틀림을 알려 주는 수어 학습 시스템</p>
+          <h3>AI Hand Sign Bridge · 수어 학습 시스템 (팀 프로젝트, 팀장)</h3>
+          <p class="card-desc">청년 피지컬 AI 일경험 프로젝트 2기 · 14조 인간지능(5명) · 2026.11~12. AI Hand 로봇 4대와 웹캠 기반 손 모양 인식 AI, 웹 대시보드를 결합한 수어 학습 시스템</p>
           <ul class="tags">
-            <li>Python</li><li>MediaPipe</li><li>scikit-learn</li><li>OpenCV</li><li>micro:bit (MakeCode)</li><li>서보 제어</li><li>무선 통신</li>
+            <li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>scikit-learn (SVM)</li><li>micro:bit</li><li>서보 제어</li><li>WebSocket 연동</li>
           </ul>
           <details>
             <summary>자세히 보기</summary>
             <dl class="story">
-              <dt>역할</dt><dd>팀장·최종 발표자. 중앙 제어와 전체 통합(단어 → 지문자 변환, 손 4대 명령 분배, 웹캠 인식 → 정답 판정까지 한 흐름으로 연결), 인식 모델 학습, WBS·회의록 관리를 맡았습니다.</dd>
-              <dt>문제</dt><dd>팔 없이 손가락 5개와 손목만 움직이는 로봇 손으로 한국 지문자를 보여 주고, 사람이 따라 한 손 모양을 실시간으로 채점해야 했습니다.</dd>
-              <dt>접근</dt><dd>손을 세움·옆·뒤집음 방향으로 나눠 배치해 손목 회전의 한계를 보완했습니다. PC → 중계 micro:bit → 무선 → 손 4대 구조로 명령을 보내고, 손마다 '받음'·'동작 끝' 응답을 돌려받게 했습니다. 인식은 MediaPipe 손 좌표 21점에 분류 모델을 붙였고, 팀원 5명이 직접 찍은 영상으로 학습했습니다.</dd>
-              <dt>결과</dt><dd>처음 보는 사람 기준 인식률 90.9%(목표 90%), 반응 약 0.6초(목표 1초). 지문자가 아닌 손짓을 걸러 내는 '없음' 클래스를 추가해 오탐의 86~94%를 막았습니다. 온라인 최종 발표와 성과공유회 참가까지 마쳤습니다.</dd>
-              <dt>해결</dt><dd>학습 인원을 2명 → 5명으로 늘리며 정확도를 52% → 86%로 끌어올렸고, 헷갈리는 글자·숫자 쌍(ㅏ/1, ㅇ/10 등)은 글자/숫자 모드를 나눠 90.9%로 올렸습니다. 재실행하면 손이 명령을 무시하던 문제(명령 번호 중복), 윈도우 줄바꿈 변환으로 micro:bit 업로드가 실패하던 문제도 원인을 찾아 고쳤습니다.</dd>
-              <dt>배운 점</dt><dd>센서 → 판단 → 동작을 실제 하드웨어로 끝까지 잇는 일은 각 부분보다 연결부에서 막힌다는 것, 그리고 AI 성능은 모델보다 데이터를 얼마나 다양한 사람에게서 모으느냐가 좌우한다는 것을 배웠습니다. 일정이 다른 5명이 함께하도록 작업을 작고 완료 기준이 분명한 단위로 나누는 법도 익혔습니다.</dd>
+              <dt>역할</dt><dd>팀장·최종 발표자. 중앙 제어 및 시스템 통합, 인식 AI 초기 개발, 회의록·활동일지·WBS 관리를 맡았습니다.</dd>
+              <dt>담당 업무</dt><dd>
+                중앙 제어 프로그램 개발 및 시스템 통합(단어 → 지문자 변환, 손 4대에 명령 분배, 인식 결과로 정답/오답 판정)<br>
+                웹캠 영상에서 MediaPipe로 손 관절 좌표를 추출하고 분류 모델로 학습·인식하는 파이프라인 구성<br>
+                PC → 중계 micro:bit → 무선 → AI Hand 4대로 명령을 보내고 동작 완료 응답을 받는 제어 연동<br>
+                팀원이 만든 React 웹 대시보드와 중앙 제어 프로그램 연동<br>
+                최종 발표(12/10)와 시연 영상 촬영
+              </dd>
+              <dt>팀 성과</dt><dd>
+                AI Hand 4대 · 인식 AI · 웹 대시보드를 하나로 통합한 시스템 구현<br>
+                팀 테스트에서 처음 보는 사람 기준 손 모양 인식률 90.9% (팀원 5명 데이터, 사람별 교차검증, 지문자/지숫자 모드 분리)<br>
+                인식 응답 시간 약 0.6초 (팀 테스트 기록)<br>
+                2026.12.10 최종 발표, 12.21 성과공유회 참여
+              </dd>
+              <dt>배운 점</dt><dd>학습 인원을 늘릴수록 처음 보는 사람에 대한 인식률이 크게 올라, 모델보다 데이터의 다양성이 중요하다는 것을 확인했습니다. 센서 → 판단 → 동작을 실제 하드웨어로 잇는 과정에서는 개별 기능보다 연결부(통신, 응답 확인, 업로드 환경)에서 문제가 많이 생긴다는 것도 배웠습니다.</dd>
             </dl>
           </details>
           <p class="links">
             <a href="https://drive.google.com/file/d/1gelfGUOYlnPfwqAkZl8lgB1icd1w3SOG/view" target="_blank" rel="noopener">시연 영상 ↗</a>
-            <a href="https://ranma0831-lang.github.io/aihand-sign-bridge/" target="_blank" rel="noopener">웹 대시보드 ↗</a>
+            <a href="https://ranma0831-lang.github.io/aihand-sign-bridge/" target="_blank" rel="noopener">웹 대시보드 (팀원 제작) ↗</a>
             <span class="muted">팀 코드 저장소는 비공개입니다.</span>
           </p>
         </article>
@@ -127,18 +137,18 @@
 
         <article class="card">
           <p class="card-num">03</p>
-          <h3>3축 모터 제어 · EMI 측정</h3>
-          <p class="card-desc">이엠코어텍 · 약 1년 6개월. 모터 3개로 X·Y·Z축을 움직이며 EMI를 측정하고 결과를 읽는 LabVIEW 프로그램 관리</p>
+          <h3>EMI 측정 시스템 개선 · 3축 모터 제어</h3>
+          <p class="card-desc">이엠코어텍 · 약 1년 6개월(졸업 전 약 1년, 졸업 후 약 6개월). LabVIEW와 Arduino로 3축 EMI 측정 프로그램을 개선하고 실시간 결과 그래프 구현</p>
           <ul class="tags">
-            <li>LabVIEW</li><li>Arduino</li><li>모터 제어</li><li>EMI 측정</li><li>납땜</li>
+            <li>LabVIEW</li><li>Arduino</li><li>모터 제어</li><li>EMI 측정</li><li>SolidWorks</li><li>3D 프린팅</li><li>납땜</li>
           </ul>
           <details>
             <summary>자세히 보기</summary>
             <dl class="story">
-              <dt>역할</dt><dd>사원. 선배 보조로 납땜 등 하드웨어 작업부터 시작해 3축 EMI 측정기 프로그램 관리로 업무가 넓어졌습니다.</dd>
-              <dt>문제</dt><dd>측정 위치를 X·Y·Z 3축으로 옮겨 가며 EMI(전자파 간섭)를 측정하고, 그 결과를 읽어야 했습니다.</dd>
-              <dt>접근</dt><dd>선배가 만든 모터 제어·EMI 측정 프로그램(백엔드)은 그대로 활용하고, 그 위에 3축 조작 프로그램을 연동했습니다. LabVIEW 명령을 아두이노로 보내 모터 3개를 축별로 구동했고, 측정 결과를 읽는 프로그램은 LabVIEW로 직접 만들었습니다.</dd>
-              <dt>결과</dt><dd>모터 3개로 X·Y·Z축을 하나씩 움직이며 EMI를 측정하고 결과를 확인하는 흐름을 구성했습니다.</dd>
+              <dt>역할</dt><dd>사원(EMI 필터 관련 업무). 선배의 소자 납땜, 실험 준비, 결과 기록 보조로 시작해 3축 EMI 측정 프로그램 개선을 맡았습니다.</dd>
+              <dt>문제</dt><dd>측정 위치를 X·Y·Z 3축으로 옮겨 가며 EMI(전자파 간섭)를 측정하는데, 이동 경로에 불필요한 이동이 많았고 측정 결과는 별도 프로그램에서 따로 읽어야 했습니다.</dd>
+              <dt>접근</dt><dd>기존 코드를 수 주~약 한 달간 분석한 뒤, 장비 연동 부분은 유지하고 나머지 프로그램 로직을 새로 작성했습니다. 좌표 이동 경로를 지그재그(serpentine) 방식으로 바꾸고, LabVIEW 명령을 Arduino로 보내 모터 3개를 축별로 구동했습니다. SolidWorks로 노이즈 누설 방지용 덮개를 설계해 3D 프린팅으로 제작했습니다.</dd>
+              <dt>결과</dt><dd>측정 지점 간 이동 시간을 줄여 전체 측정 시간을 절약했고, 측정 결과를 별도 프로그램 없이 자체 프로그램 안에서 실시간 그래프로 확인할 수 있게 했습니다.</dd>
               <dt>배운 점</dt><dd>이미 있는 시스템을 이해하고 그 위에 필요한 기능을 연결하는 법, 그리고 "모터로 위치를 옮기고 → 측정하고 → 데이터를 읽는" 실제 계측 장비의 흐름을 익혔습니다.</dd>
             </dl>
           </details>
@@ -229,14 +239,14 @@
         <div class="skill-row">
           <h3>AI·비전</h3>
           <ul class="tags">
-            <li class="tag-strong">YOLO26</li><li class="tag-strong">MediaPipe</li><li class="tag-strong">OpenCV</li><li class="tag-strong">scikit-learn</li>
+            <li class="tag-strong">YOLO26</li><li class="tag-strong">MediaPipe</li><li class="tag-strong">OpenCV</li><li class="tag-strong">scikit-learn (SVM·MLP)</li>
             <li class="tag-light">Teachable Machine</li>
           </ul>
         </div>
         <div class="skill-row">
           <h3>하드웨어·제어</h3>
           <ul class="tags">
-            <li class="tag-strong">Arduino (C++)</li><li class="tag-strong">LabVIEW</li><li class="tag-strong">3축 모터 제어</li><li class="tag-strong">EMI 측정 데이터 읽기</li><li class="tag-strong">센서·LED·7세그먼트</li><li class="tag-strong">납땜</li><li class="tag-strong">micro:bit (MakeCode)</li><li class="tag-strong">서보 제어</li><li class="tag-strong">micro:bit 무선 통신</li>
+            <li class="tag-strong">Arduino (C++)</li><li class="tag-strong">LabVIEW</li><li class="tag-strong">3축 모터 제어</li><li class="tag-strong">EMI 측정 데이터 읽기</li><li class="tag-strong">센서·LED·7세그먼트</li><li class="tag-strong">납땜</li><li class="tag-strong">micro:bit</li><li class="tag-strong">서보 제어</li><li class="tag-strong">SolidWorks · 3D 프린팅</li>
             <li class="tag-light">arduino-cli</li>
           </ul>
         </div>
@@ -250,7 +260,7 @@
           <h3>도구</h3>
           <ul class="tags">
             <li class="tag-strong">Git/GitHub</li><li class="tag-strong">GitHub Pages</li><li class="tag-strong">AI 코드 에이전트 (Claude)</li>
-            <li class="tag-light">LLM API</li><li class="tag-light">Firecrawl</li>
+            <li class="tag-light">LLM API</li><li class="tag-light">Firecrawl</li><li class="tag-light">WebSocket</li>
           </ul>
         </div>
       </div>
@@ -259,11 +269,11 @@
       <ol class="timeline">
         <li>
           <span class="when">재학 중 ~ 졸업 직후</span>
-          <span class="what"><strong>이엠코어텍 사원</strong> (약 1년 6개월)<br>납땜 보조 → 3축 EMI 측정기 LabVIEW 프로그램 관리</span>
+          <span class="what"><strong>이엠코어텍 사원</strong> (약 1년 6개월, EMI 필터 관련 업무)<br>납땜·실험 보조 → 3축 EMI 측정 프로그램 개선</span>
         </li>
         <li>
           <span class="when">2019</span>
-          <span class="what"><strong>졸업</strong><br>전기전자공학 · 기계시스템설계및생산공학</span>
+          <span class="what"><strong>UNIST 졸업</strong><br>전기전자공학(1트랙) · 기계시스템설계(2트랙)</span>
         </li>
         <li>
           <span class="when">2024.10 ~ 2025.05</span>
@@ -277,7 +287,7 @@
           <span class="when">2026.10 ~ 2026.12</span>
           <span class="what"><strong>청년 피지컬AI 일경험 프로젝트 2기</strong> 기초과정<br>
             피지컬AI 개념 → Python·데이터 → LLM API → OpenCV·웹캠 → 전자회로·센서·액추에이터 → MQTT/HTTP → 웹 대시보드<br>
-            팀 프로젝트(팀장): AI Hand 수어 학습 로봇, 온라인 최종 발표 · 성과공유회 참가</span>
+            14조 팀장·발표자: AI Hand 수어 학습 시스템, 2026.12 최종 발표 · 성과공유회 참여</span>
         </li>
       </ol>
     </section>
