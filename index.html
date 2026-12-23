@@ -58,14 +58,15 @@
             모터 3개로 X·Y·Z축을 움직이는 EMI 측정기의 LabVIEW 프로그램을 맡아 관리했습니다.
           </p>
           <p>
-            지금은 피지컬 AI 과정에서 비전 인식, 센서, 액추에이터 제어를 하나씩 직접 만들어 보며,
-            보고 판단하고 움직이는 로봇을 향해 공부하고 있습니다.
+            피지컬 AI 과정에서 비전 인식, 센서, 액추에이터 제어를 하나씩 직접 만들어 보았고,
+            마지막 팀 프로젝트에서는 팀장으로 로봇 손 4대와 손 모양 인식 AI를 하나로 묶어
+            보고 판단하고 움직이는 수어 학습 로봇을 완성했습니다.
           </p>
         </div>
         <dl class="facts">
           <div><dt>전공</dt><dd>전기전자공학 · 기계시스템설계및생산공학</dd></div>
           <div><dt>실무</dt><dd>이엠코어텍 사원 (약 1년 6개월)</dd></div>
-          <div><dt>현재</dt><dd>청년 피지컬AI 일경험 프로젝트 2기</dd></div>
+          <div><dt>최근</dt><dd>청년 피지컬AI 일경험 프로젝트 2기 (팀장, 수어 학습 로봇)</dd></div>
           <div><dt>관심</dt><dd>로봇 제어·조작</dd></div>
         </dl>
       </div>
@@ -76,8 +77,33 @@
       <h2 class="section-title">Projects</h2>
       <div class="projects">
 
-        <article class="card">
+        <article class="card card-wide">
           <p class="card-num">01</p>
+          <h3>AI Hand Sign Bridge · 수어 학습 로봇 (팀장)</h3>
+          <p class="card-desc">청년 피지컬AI 2기 팀 프로젝트 · 5명 · 2026.11~12. 로봇 손 4대가 지문자·지숫자를 보여 주고, 웹캠으로 사용자의 손 모양을 인식해 맞음/틀림을 알려 주는 수어 학습 시스템</p>
+          <ul class="tags">
+            <li>Python</li><li>MediaPipe</li><li>scikit-learn</li><li>OpenCV</li><li>micro:bit (MakeCode)</li><li>서보 제어</li><li>무선 통신</li>
+          </ul>
+          <details>
+            <summary>자세히 보기</summary>
+            <dl class="story">
+              <dt>역할</dt><dd>팀장·최종 발표자. 중앙 제어와 전체 통합(단어 → 지문자 변환, 손 4대 명령 분배, 웹캠 인식 → 정답 판정까지 한 흐름으로 연결), 인식 모델 학습, WBS·회의록 관리를 맡았습니다.</dd>
+              <dt>문제</dt><dd>팔 없이 손가락 5개와 손목만 움직이는 로봇 손으로 한국 지문자를 보여 주고, 사람이 따라 한 손 모양을 실시간으로 채점해야 했습니다.</dd>
+              <dt>접근</dt><dd>손을 세움·옆·뒤집음 방향으로 나눠 배치해 손목 회전의 한계를 보완했습니다. PC → 중계 micro:bit → 무선 → 손 4대 구조로 명령을 보내고, 손마다 '받음'·'동작 끝' 응답을 돌려받게 했습니다. 인식은 MediaPipe 손 좌표 21점에 분류 모델을 붙였고, 팀원 5명이 직접 찍은 영상으로 학습했습니다.</dd>
+              <dt>결과</dt><dd>처음 보는 사람 기준 인식률 90.9%(목표 90%), 반응 약 0.6초(목표 1초). 지문자가 아닌 손짓을 걸러 내는 '없음' 클래스를 추가해 오탐의 86~94%를 막았습니다. 온라인 최종 발표와 성과공유회 참가까지 마쳤습니다.</dd>
+              <dt>해결</dt><dd>학습 인원을 2명 → 5명으로 늘리며 정확도를 52% → 86%로 끌어올렸고, 헷갈리는 글자·숫자 쌍(ㅏ/1, ㅇ/10 등)은 글자/숫자 모드를 나눠 90.9%로 올렸습니다. 재실행하면 손이 명령을 무시하던 문제(명령 번호 중복), 윈도우 줄바꿈 변환으로 micro:bit 업로드가 실패하던 문제도 원인을 찾아 고쳤습니다.</dd>
+              <dt>배운 점</dt><dd>센서 → 판단 → 동작을 실제 하드웨어로 끝까지 잇는 일은 각 부분보다 연결부에서 막힌다는 것, 그리고 AI 성능은 모델보다 데이터를 얼마나 다양한 사람에게서 모으느냐가 좌우한다는 것을 배웠습니다. 일정이 다른 5명이 함께하도록 작업을 작고 완료 기준이 분명한 단위로 나누는 법도 익혔습니다.</dd>
+            </dl>
+          </details>
+          <p class="links">
+            <a href="https://drive.google.com/file/d/1gelfGUOYlnPfwqAkZl8lgB1icd1w3SOG/view" target="_blank" rel="noopener">시연 영상 ↗</a>
+            <a href="https://ranma0831-lang.github.io/aihand-sign-bridge/" target="_blank" rel="noopener">웹 대시보드 ↗</a>
+            <span class="muted">팀 코드 저장소는 비공개입니다.</span>
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="card-num">02</p>
           <h3>웹캠 객체·제스처 인식</h3>
           <p class="card-desc">웹캠 하나로 객체·손·얼굴을 인식하고, 직접 만든 제스처까지 학습시킨 웹 데모</p>
           <ul class="tags">
@@ -100,7 +126,7 @@
         </article>
 
         <article class="card">
-          <p class="card-num">02</p>
+          <p class="card-num">03</p>
           <h3>3축 모터 제어 · EMI 측정</h3>
           <p class="card-desc">이엠코어텍 · 약 1년 6개월. 모터 3개로 X·Y·Z축을 움직이며 EMI를 측정하고 결과를 읽는 LabVIEW 프로그램 관리</p>
           <ul class="tags">
@@ -120,7 +146,7 @@
         </article>
 
         <article class="card">
-          <p class="card-num">03</p>
+          <p class="card-num">04</p>
           <h3>아두이노 반응속도 게임 &amp; 박수 LED</h3>
           <p class="card-desc">버튼·소리 센서 입력에 맞춰 LED와 7세그먼트를 제어</p>
           <ul class="tags">
@@ -142,7 +168,7 @@
         </article>
 
         <article class="card">
-          <p class="card-num">04</p>
+          <p class="card-num">05</p>
           <h3>포즈로 조종하는 뱀게임</h3>
           <p class="card-desc">몸짓을 상·하·좌·우로 인식해 게임 속 뱀을 조종</p>
           <ul class="tags">
@@ -164,7 +190,7 @@
         </article>
 
         <article class="card card-wide">
-          <p class="card-num">05</p>
+          <p class="card-num">06</p>
           <h3>기획 연습: AI 타로 풀이 서비스</h3>
           <p class="card-desc">시장 조사부터 기획, 동작하는 시제품까지 서비스 기획의 전 과정을 한 바퀴 돌아본 연습 프로젝트</p>
           <ul class="tags">
@@ -210,7 +236,7 @@
         <div class="skill-row">
           <h3>하드웨어·제어</h3>
           <ul class="tags">
-            <li class="tag-strong">Arduino (C++)</li><li class="tag-strong">LabVIEW</li><li class="tag-strong">3축 모터 제어</li><li class="tag-strong">EMI 측정 데이터 읽기</li><li class="tag-strong">센서·LED·7세그먼트</li><li class="tag-strong">납땜</li>
+            <li class="tag-strong">Arduino (C++)</li><li class="tag-strong">LabVIEW</li><li class="tag-strong">3축 모터 제어</li><li class="tag-strong">EMI 측정 데이터 읽기</li><li class="tag-strong">센서·LED·7세그먼트</li><li class="tag-strong">납땜</li><li class="tag-strong">micro:bit (MakeCode)</li><li class="tag-strong">서보 제어</li><li class="tag-strong">micro:bit 무선 통신</li>
             <li class="tag-light">arduino-cli</li>
           </ul>
         </div>
@@ -248,9 +274,10 @@
           <span class="what"><strong>전기기사 과정 수강</strong></span>
         </li>
         <li>
-          <span class="when">2026.10 ~</span>
+          <span class="when">2026.10 ~ 2026.12</span>
           <span class="what"><strong>청년 피지컬AI 일경험 프로젝트 2기</strong> 기초과정<br>
-            피지컬AI 개념 → Python·데이터 → LLM API → OpenCV·웹캠 → 전자회로·센서·액추에이터 → MQTT/HTTP → 웹 대시보드</span>
+            피지컬AI 개념 → Python·데이터 → LLM API → OpenCV·웹캠 → 전자회로·센서·액추에이터 → MQTT/HTTP → 웹 대시보드<br>
+            팀 프로젝트(팀장): AI Hand 수어 학습 로봇, 온라인 최종 발표 · 성과공유회 참가</span>
         </li>
       </ol>
     </section>
