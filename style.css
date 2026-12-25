@@ -164,6 +164,8 @@ a:hover { text-decoration: underline; }
   font-size: 15px;
   font-weight: 600;
 }
+.keywords { margin: -4px 0 16px; font-size: 14px; color: var(--text); }
+.keywords span { margin-right: 6px; color: var(--accent); font-size: 13px; font-weight: 700; }
 .muted { color: var(--text-muted); font-weight: 400; font-size: 14px; }
 
 /* 태그 */
